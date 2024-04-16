@@ -1,0 +1,24 @@
+{
+  "common": {
+    "version": "Versão",
+    "name":"Cartão Secretária Linak",
+    "description": "Cartão para controlar a altura da secretária",
+    "invalid_configuration": "Configuração inválida",
+    "desk_and_height_required": "É necessário uma secretária e um sensor de altura",
+    "min_and_max_height_required": "Necessário as configurações de `min_height` e `max_height`"
+  },
+  "editor": {
+    "name": "Nome (Opcional)",
+    "desk":"Entidade da Secretária (Obrigatório)",
+    "height_sensor":"Sensor de Altura (Obrigatório)",
+    "connection_sensor":"Sensor de Ligação (Obrigatório)",
+    "moving_sensor":"Sensor de Movimento (Obrigatório)",
+    "min_height":"Altura Mínima (Obrigatório)",
+    "max_height":"Altura Máxima (Obrigatório)",
+    "presets":"Predefinições"
+  },
+  "status": {
+    "connected": "Ligado",
+    "disconnected": "Desligado"
+  }
+}
